@@ -1,0 +1,20 @@
+[project]
+name = "seg-fix"
+version = "0.1.0"
+description = "将Excel轴位图中心精确映射到原始DICOM帧与像素坐标"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pillow>=13.0.0",
+    "pydicom>=3.0.2",
+    "pynrrd>=1.1.4",
+]
+
+[project.scripts]
+seg-fix = "seg_fix:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
